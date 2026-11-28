@@ -1,7 +1,7 @@
 import http from "node:http";
 
 const PORT = process.env.PORT || 3000;
-const BOT_TOKEN = process.env.BOT_TOKEN || "9247554418:AAHCfPpdfRGx8MX3nUjP-A9ySmhl3s_iUH4";
+const BOT_TOKEN = process.env.BOT_TOKEN || "9141860726:AAFxqfuvBmyPIgxDTrL4KKfzr1JXu-SLV10";
 const CHANNEL_ID = process.env.CHANNEL_ID || "@ZYNHAXX";
 const SECRET_KEY = process.env.SECRET_KEY || "RULZZ909_VIP_KEY";
 
